@@ -44,5 +44,7 @@ let html1 = ''; try { seen.h.mouseenter({ clientX: 1, clientY: 1 }); } catch (e)
 html1 = els.tip?.innerHTML || '';
 ok(/Historical Win Rate/.test(html1), 'year bracket tooltip is the historical rate: ' + html1.replace(/<[^>]+>/g, ' ').slice(0, 80));
 ok(/9[5-9]\.\d%/.test(html1), '1 v 16 tooltip is 95-99%: ' + html1.replace(/<[^>]+>/g, ' ').slice(0, 120));
+els.tip.style.display = 'block'; try { run('renderBracketInto(buildHistBracket(1997),"histBc",false)'); } catch (e) {} // fake page: drawing the lines may stop early
+ok(els.tip.style.display === 'none', 'drawing another year hides the old tooltip');
 console.log(`${n} checks, ${bad} failed`);
 process.exit(bad ? 1 : 0);
