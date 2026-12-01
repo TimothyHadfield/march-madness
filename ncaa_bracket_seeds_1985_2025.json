@@ -1262,7 +1262,7 @@
           1,
           5,
           3,
-          2
+          7
         ],
         "s16_winners": [
           1,
@@ -1851,24 +1851,24 @@
         "r64_winners": [
           1,
           8,
-          5,
+          12,
           4,
           6,
-          3,
-          7,
+          14,
+          10,
           2
         ],
         "r32_winners": [
           1,
           4,
-          6,
-          2
+          14,
+          10
         ],
         "s16_winners": [
-          1,
-          2
+          4,
+          10
         ],
-        "e8_winner": 1
+        "e8_winner": 4
       },
       "Midwest": {
         "r64_winners": [
@@ -1897,24 +1897,24 @@
         "r64_winners": [
           1,
           8,
-          12,
+          5,
           4,
           6,
-          14,
-          10,
+          3,
+          7,
           2
         ],
         "r32_winners": [
           1,
           4,
-          14,
-          10
+          6,
+          2
         ],
         "s16_winners": [
-          4,
-          10
+          1,
+          2
         ],
-        "e8_winner": 4
+        "e8_winner": 1
       },
       "f4": [
         {
@@ -1925,19 +1925,19 @@
             },
             {
               "seed": 4,
-              "region": "West"
+              "region": "Southeast"
             }
           ],
           "winner": {
             "seed": 4,
-            "region": "West"
+            "region": "Southeast"
           }
         },
         {
           "matchup": [
             {
               "seed": 1,
-              "region": "Southeast"
+              "region": "West"
             },
             {
               "seed": 1,
@@ -1946,7 +1946,7 @@
           ],
           "winner": {
             "seed": 1,
-            "region": "Southeast"
+            "region": "West"
           }
         }
       ],
@@ -1954,16 +1954,16 @@
         "matchup": [
           {
             "seed": 4,
-            "region": "West"
+            "region": "Southeast"
           },
           {
             "seed": 1,
-            "region": "Southeast"
+            "region": "West"
           }
         ],
         "winner": {
           "seed": 4,
-          "region": "West"
+          "region": "Southeast"
         }
       }
     },
@@ -4678,24 +4678,24 @@
         "r64_winners": [
           1,
           9,
-          12,
+          5,
           4,
-          11,
-          3,
-          10,
-          15
+          6,
+          14,
+          7,
+          2
         ],
         "r32_winners": [
           1,
-          4,
-          11,
-          10
+          5,
+          6,
+          7
         ],
         "s16_winners": [
           1,
-          10
+          6
         ],
-        "e8_winner": 10
+        "e8_winner": 1
       },
       "South": {
         "r64_winners": [
@@ -4724,24 +4724,24 @@
         "r64_winners": [
           1,
           9,
-          5,
+          12,
           4,
-          6,
-          14,
-          7,
-          2
+          11,
+          3,
+          10,
+          15
         ],
         "r32_winners": [
           1,
-          5,
-          6,
-          7
+          4,
+          11,
+          10
         ],
         "s16_winners": [
           1,
-          6
+          10
         ],
-        "e8_winner": 1
+        "e8_winner": 10
       },
       "West": {
         "r64_winners": [
@@ -4771,16 +4771,16 @@
           "matchup": [
             {
               "seed": 1,
-              "region": "Midwest"
+              "region": "East"
             },
             {
               "seed": 10,
-              "region": "East"
+              "region": "Midwest"
             }
           ],
           "winner": {
             "seed": 1,
-            "region": "Midwest"
+            "region": "East"
           }
         },
         {
@@ -4808,7 +4808,7 @@
           },
           {
             "seed": 1,
-            "region": "Midwest"
+            "region": "East"
           }
         ],
         "winner": {

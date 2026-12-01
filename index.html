@@ -456,6 +456,7 @@ function bldEmpty(){
 function renderBracket(){renderBracketInto(br,'bc',true)}
 
 function renderBracketInto(data,containerId,showStats){
+  tipFor=showStats?showTip:showHypoTip;
   const c=document.getElementById(containerId);c.innerHTML='';
   const lR=data.regions.slice(0,2),rR=data.regions.slice(2,4);
   function gather(rl){const rds=[];for(let i=0;i<4;i++){const m=[];for(const r of rl)if(r.rounds[i])m.push(...r.rounds[i]);if(m.length)rds.push(m)}return rds}
@@ -550,11 +551,13 @@ function mkPT(m){
   cb.appendChild(g);col.appendChild(cb);return col;
 }
 
+let tipFor=showTip; // year brackets show historical odds, the simulator shows model odds
 function mkMU(m){
+  const tip=tipFor;
   const d=document.createElement('div');d.className='mu';
   d.appendChild(mkTM(m.teamA,m));
   d.appendChild(mkTM(m.teamB,m));
-  d.addEventListener('mouseenter',e=>showTip(e,m));
+  d.addEventListener('mouseenter',e=>tip(e,m));
   d.addEventListener('mousemove',e=>moveTip(e));
   d.addEventListener('mouseleave',hideTip);
   return d;
